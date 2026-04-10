@@ -1,0 +1,1 @@
+-- purpose of this repository is to learning the frontend for machine learning , also learned how  app routing works and creating api's using flask
