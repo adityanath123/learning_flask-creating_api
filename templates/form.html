@@ -1,0 +1,19 @@
+<div class="calculate">
+    <h1>Calculate average marks</h1>
+
+    <!-- Main Input For Receiving Query to our ML-->
+     <form action="{{ url_for('form') }}" method="POST">
+        <input type="text" name="maths" placeholder="Enter marks in Maths" required = "required"/>
+        <input type="text" name="physics" placeholder="Enter marks in Physics" required = "required"/>
+        <input type="text" name="chemistry" placeholder="Enter marks in Chemistry" required = "required"/>
+        <button type="submit" class="btn btn-primary btn-block btn-large">Calculate Button</button>
+    </form>
+
+    <br>
+    The average marks is : {{ score }}
+    <br>
+</div>
+
+
+</body>
+</html>
